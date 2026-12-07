@@ -1,0 +1,10 @@
+[
+  {"id": 1, "codigo": "ADM-PRO-001", "titulo": "Procedimiento de solicitud de vacaciones", "categoria": "Procedimientos", "version": "2.1", "responsable": "Unidad de Personas", "actualizado": "2026-08-12", "estado": "Vigente"},
+  {"id": 2, "codigo": "ADM-PRO-002", "titulo": "Procedimiento de compras menores", "categoria": "Procedimientos", "version": "1.4", "responsable": "Abastecimiento", "actualizado": "2026-07-30", "estado": "Vigente"},
+  {"id": 3, "codigo": "ADM-FOR-001", "titulo": "Formulario de rendición de gastos", "categoria": "Formularios", "version": "3.0", "responsable": "Finanzas", "actualizado": "2026-09-05", "estado": "Vigente"},
+  {"id": 4, "codigo": "ADM-FOR-002", "titulo": "Formulario de permiso administrativo", "categoria": "Formularios", "version": "1.2", "responsable": "Unidad de Personas", "actualizado": "2026-06-18", "estado": "Vigente"},
+  {"id": 5, "codigo": "ADM-REG-001", "titulo": "Reglamento interno de orden, higiene y seguridad", "categoria": "Reglamentos", "version": "4.0", "responsable": "Gerencia", "actualizado": "2026-03-01", "estado": "Vigente"},
+  {"id": 6, "codigo": "ADM-INS-001", "titulo": "Instructivo de uso de correo institucional", "categoria": "Instructivos", "version": "1.0", "responsable": "Tecnologías de la Información", "actualizado": "2026-05-22", "estado": "En revisión"},
+  {"id": 7, "codigo": "ADM-INS-002", "titulo": "Instructivo de archivo y respaldo de documentos", "categoria": "Instructivos", "version": "2.0", "responsable": "Tecnologías de la Información", "actualizado": "2026-09-14", "estado": "Vigente"},
+  {"id": 8, "codigo": "ADM-PLA-001", "titulo": "Plantilla de acta de reunión", "categoria": "Plantillas", "version": "1.1", "responsable": "Secretaría", "actualizado": "2026-04-09", "estado": "Vigente"}
+]

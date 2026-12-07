@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Documentos | Unidad Administrativa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Catálogo de Documentos</h1>
+    <p>Unidad Administrativa · versión única y vigente de cada documento</p>
+    <div id="estado" class="estado cargando">Comprobando estado del servicio…</div>
+  </header>
+
+  <main>
+    <section class="filtros">
+      <label for="categoria">Filtrar por categoría:</label>
+      <select id="categoria">
+        <option value="">Todas</option>
+      </select>
+      <span id="contador"></span>
+    </section>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Código</th><th>Título</th><th>Categoría</th>
+          <th>Versión</th><th>Responsable</th><th>Actualizado</th><th>Estado</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-documentos">
+        <tr><td colspan="7">Cargando catálogo desde la API…</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    Flujo: Navegador → frontend (Nginx :8080) → api (Flask :5000, red interna Docker Compose)
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
